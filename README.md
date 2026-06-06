@@ -86,6 +86,7 @@ No external packages are required.
 ## Future Improvements
 
 * Add transaction history for each bank account
+* Add an user to user transaction option
 * Add an overdraft option up to a specific credit limit
 * Improve input validation
 * Add delete account option
